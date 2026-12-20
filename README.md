@@ -3,10 +3,11 @@
 
 # Adib Ridha
 
-**Digital Business Student**  
+**Digital Business Student**
+
 Universitas Diponegoro · Indonesia
 
-Exploring the intersection of business, technology,  
+Exploring the intersection of business, technology,
 and digital innovation.
 
 </div>
@@ -33,9 +34,9 @@ Digital Business · Information Systems · Technology · Data & Analytics
 </p>
 
 <p align="center">
-  <p align="center">
   Used in SIM-KLIKBARCODE · Hono · Cloudflare Workers · Cloudflare D1
 </p>
+
 <hr />
 
 ### Projects & Experiments
@@ -47,5 +48,14 @@ A space for documenting projects, ideas, and practical explorations as I continu
 <hr />
 
 <div align="center">
-  <sub>Learning continuously. Building thoughtfully.</sub>
+
+<img
+  src="https://hits.sh/github.com/adibridha.svg?style=for-the-badge&label=PROFILE%20HITS&color=9ca3af&labelColor=4b5563"
+  alt="Profile hits"
+/>
+
+<p>
+  <em>Learning continuously. Building thoughtfully.</em>
+</p>
+
 </div>
