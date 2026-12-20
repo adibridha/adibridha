@@ -11,7 +11,7 @@ and digital innovation.
 
 </div>
 
----
+<hr />
 
 ### About
 
@@ -21,13 +21,30 @@ I'm a Digital Business student at Universitas Diponegoro, interested in explorin
 
 Digital Business · Information Systems · Technology · Data & Analytics
 
+<hr />
+
+### Technology in Practice
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,cloudflare,sqlite,vitest&theme=light&perline=7"
+    alt="Technologies used in my current project work"
+  />
+</p>
+
+<p align="center">
+  <p align="center">
+  Used in SIM-KLIKBARCODE · Hono · Cloudflare Workers · Cloudflare D1
+</p>
+<hr />
+
 ### Projects & Experiments
 
-A growing collection of projects, experiments, and things I'm learning.
+A space for documenting projects, ideas, and practical explorations as I continue learning.
 
 [Explore all repositories →](https://github.com/adibridha?tab=repositories)
 
----
+<hr />
 
 <div align="center">
   <sub>Learning continuously. Building thoughtfully.</sub>
